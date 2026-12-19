@@ -1,4 +1,4 @@
-# Choose Your Own Adventure Game
+# python Choose Your Own Adventure Game
 
 An interactive, text-based Choose Your Own Adventure game built with Python. Navigate branching storylines, make critical decisions, and see where your choices lead—from surviving perilous traps to uncovering hidden treasures.
 
